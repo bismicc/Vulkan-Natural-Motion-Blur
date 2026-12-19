@@ -13,8 +13,8 @@ The config GUI can be accessed via these commands: ```/motionblur``` ```/mb```
 
 ## Requirements and Compatibility
 
-- Minecraft 26.1 to 26.1.2 (built against 26.1.2)
-- Fabric Loader 0.18.6 or newer (built with 0.20.1)
+- Minecraft 26.1 to 26.1.2 (tested with 26.1.2)
+- Fabric Loader 0.18.6 or newer (tested with 0.20.1)
 - Fabric API
 - Cloth Config
 - Java 25
