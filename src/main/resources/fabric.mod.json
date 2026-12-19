@@ -3,7 +3,7 @@
   "id": "naturalmotionblur",
   "version": "${version}",
   "name": "Vulkan Natural Motion Blur",
-  "description": "a fork of Natural Motion Blur for the vulkan rendering engine",
+  "description": "A fork of Natural Motion Blur 1.3.0 for Minecraft 26.1. It replaces Satin and the OpenGL post chain with a backend-neutral Blaze3D pass, which makes it work for both the Vulkan and OpenGL renderers.",
   "authors": [
     "ItsPasi"
   ],
