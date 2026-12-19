@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="docs/blur%20icon%20320px.png" alt="Vulkan Natural Motion Blur" />
+    <img src="https://raw.githubusercontent.com/bismicc/vulkan-natural-motion-blur/main/docs/blur%20icon%20320px.png" alt="Vulkan Natural Motion Blur" />
     
 # Vulkan Natural Motion Blur
 
@@ -17,7 +17,7 @@ This branch targets Minecraft 26.1 and newer (it is built against 26.1.2). It re
 
 The blur is rendered through the Blaze3D frame graph instead of raw OpenGL calls. This means it works with the default OpenGL renderer and with VulkanMod 0.6.6 or newer on Minecraft 26.1.x. The shader reads the depth range from the active GPU backend, so clip space depth works on both OpenGL (-1 to 1) and Vulkan (0 to 1) back ends.
 
-![thumbnail](docs/blur%20thumbnail.png)
+![thumbnail](https://raw.githubusercontent.com/bismicc/vulkan-natural-motion-blur/main/docs/blur%20thumbnail.png)
 
 ## Feature List
 - Blur Toggle - Including adjustable Keybind (B)
@@ -44,7 +44,7 @@ Instructions can also be viewed in the in-game GUI.
 
 ## Motionblur Example
 
-![example1](docs/blur%20example.png)
+![example1](https://raw.githubusercontent.com/bismicc/vulkan-natural-motion-blur/main/docs/blur%20example.png)
 
 [![Video Example](https://img.youtube.com/vi/Dxp989uGeBQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=Dxp989uGeBQ "Motion Blur Example")
 _This mod was made with the help of IMS, What42Pizza and Romain H._
