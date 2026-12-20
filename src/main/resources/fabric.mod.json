@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "naturalmotionblur",
   "version": "${version}",
-  "name": "Natural Motion Blur",
-  "description": "Natural Motion Blur Mod.",
+  "name": "Vulkan Natural Motion Blur",
+  "description": "A fork of Natural Motion Blur 1.4.5 for Minecraft 26.1. Velocity based blur is rendered through backend-neutral Blaze3D passes, so it works with VulkanMod and OpenGL. Temporal blur modes and OBS Spout recording remain OpenGL only.",
   "authors": [
     "Pasi"
   ],
@@ -32,9 +32,6 @@
     "java": ">=25",
     "fabric-api": "*",
     "yet_another_config_lib_v3": "*"
-  },
-  "breaks": {
-    "vulkanmod": "*"
   },
   "icon": "icon.png"
 }
